@@ -16,4 +16,4 @@ python examples/demo.py
 
 The demo generates an ephemeral Fernet key. Applications must generate and protect their own random Fernet master key in the VALO_VAULT_MASTER_KEY environment variable. No persistent key storage, private data, marketplace or permission service is included. Do not migrate existing encrypted data into this prototype; the key derivation differs from the source implementation.
 
-MIT. AI agents: read AGENTS.md.
+MIT. **AI agent?** Read [AGENTS.md](AGENTS.md).
