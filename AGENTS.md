@@ -1,0 +1,1 @@
+Read README.md; install the test extra in a virtual environment; run all tests and the demo. Use synthetic data. Do not add private integrations, credentials or proprietary research. Report exact tested revision and actual results.
