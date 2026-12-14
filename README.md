@@ -16,4 +16,7 @@ python examples/demo.py
 
 The demo generates an ephemeral Fernet key. Applications must generate and protect their own random Fernet master key in the VALO_VAULT_MASTER_KEY environment variable. No persistent key storage, private data, marketplace or permission service is included. Do not migrate existing encrypted data into this prototype; the key derivation differs from the source implementation.
 
-MIT. **AI agent?** Read [AGENTS.md](AGENTS.md).
+[RSAL 1.0](LICENSE), source-available. **AI agent?** Read [AGENTS.md](AGENTS.md).
+
+## Licensing (prospective)
+[RSAL 1.0](LICENSE): up to two commercial human users free; from the third a commercial license is required. AI agents do not count. Prior MIT grants remain valid. [Paid subscriptions](https://github.com/rrglab/rrglab/blob/main/COMMERCIAL-SUBSCRIPTION-POLICY.txt).
